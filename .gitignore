@@ -1,0 +1,26 @@
+# Backend dependencies
+backend/node_modules/
+
+# Frontend dependencies
+frontend/node_modules/
+
+# Secret environment files
+backend/.env
+frontend/.env
+frontend/.env.local
+
+# Uploaded files
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# Frontend build
+frontend/dist/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Editor and Windows files
+.vscode/
+.DS_Store
+Thumbs.db
